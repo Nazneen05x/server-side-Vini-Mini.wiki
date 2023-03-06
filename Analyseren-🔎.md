@@ -1,3 +1,17 @@
+## _Maandag 06-03-2023 🗓️_
+
+## Doel opdracht 🎯 - Opdrachtgever 🥜
+
+## Debriefing 📝
+
+## _Dinsdag 07-03-2023 🗓️_
+
+##  Sprintplanning Miro Board
+
+## User Stories
+
+## Inventarisatie
+
 ## Definitions of done ✅
 
 * Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
