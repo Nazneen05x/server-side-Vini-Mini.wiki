@@ -1,5 +1,7 @@
 ## _Maandag 06-03-2023 🗓️_
 
+## Inventarisatie
+
 ## Doel opdracht 🎯 - Opdrachtgever 🥜
 
 ## Debriefing 📝
@@ -10,7 +12,6 @@
 
 ## User Stories
 
-## Inventarisatie
 
 ## Definitions of done ✅
 
