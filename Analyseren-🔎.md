@@ -27,7 +27,7 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 
 ## Github project board 🗒️
 
-Ik heb een Github project board aangemaakt, om bij te houden wat ik allemaal moet doen voor deze sprint (project) en wat ik allemaal al heb gedaan (afgerond)
+Ik heb een Github project board aangemaakt, om bij te houden en af te vinken wat ik allemaal heb gedaan (afgerond) en moet doen voor deze sprint (project)
 
 > Bekijk hier de project board: https://github.com/users/Nazneen05x/projects/3
 
