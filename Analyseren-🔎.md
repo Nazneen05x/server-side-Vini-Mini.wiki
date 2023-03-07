@@ -21,8 +21,6 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 
 ##  Sprintplanning Miro Board
 
-## User Stories
-
 ## Github project board
 
 Ik heb een Github project board aangemaakt, om bij te houden wat ik allemaal moet doen voor deze sprint (project) en wat ik allemaal al heb gedaan (afgerond)
