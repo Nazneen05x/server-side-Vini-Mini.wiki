@@ -1,7 +1,7 @@
 # WEEK 1: SERVER-SIDE-VINI-MINI 🥜
 ## _Maandag 06-03-2023 🗓️_
 
-## Inventarisatie
+## Inventarisatie 📋
 
 ## Doel opdracht 🎯 - Opdrachtgever 🥜
 
@@ -19,17 +19,21 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 
 ## _Dinsdag 07-03-2023 🗓️_
 
-##  Sprintplanning Miro Board
+##  Sprintplanning Miro Board 🗒️
 
-## Github project board
+> Bekijk hier de miro board: https://miro.com/app/board/uXjVPiPejQ8=/
+
+<img src="https://user-images.githubusercontent.com/112861261/223521417-62bd7e37-7f0d-4abe-9d24-22866f74c754.png" width="700">
+
+## Github project board 🗒️
 
 Ik heb een Github project board aangemaakt, om bij te houden wat ik allemaal moet doen voor deze sprint (project) en wat ik allemaal al heb gedaan (afgerond)
 
 > Bekijk hier de project board: https://github.com/users/Nazneen05x/projects/3
 
-<img src="https://user-images.githubusercontent.com/112861261/223468907-f12abde1-c757-49a5-8b60-c084ccd761b3.png" width="500">
+<img src="https://user-images.githubusercontent.com/112861261/223468907-f12abde1-c757-49a5-8b60-c084ccd761b3.png" width="700">
 
-
+## _Woensdag 08-03-2023 🗓️_
 
 ## Definitions of done ✅
 
