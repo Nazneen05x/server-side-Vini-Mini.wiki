@@ -2,6 +2,13 @@
 ## _Maandag 06-03-2023 🗓️_
 
 ## Inventarisatie 📋
+* Server-side website maken voor de opdrachtgever met een REST API. 
+* De website ontwikkelen (bouwen) met Node/Express/Ejs (Json) (ontwikkelomgeving installeren). 
+* De website ontwerpen (inspiratie opdoen, Rest Api bekijken, schetsen, figma en breakdown-schets). 
+* User story uitkiezen (#23,20,12).
+* Website online publiceren op Cyclic of een andere hosting platform. 
+* Code/Design-review (website laten testen). 
+* Wiki en read me schrijven. 
 
 ## Doel opdracht 🎯 - Opdrachtgever 🥜
 
