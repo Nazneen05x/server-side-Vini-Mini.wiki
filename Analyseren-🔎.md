@@ -5,6 +5,15 @@
 ## Doel opdracht 🎯 - Opdrachtgever 🥜
 
 ## Debriefing 📝
+Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven voor de opdrachtgever. Deze debriefing heb ik samen geschreven met: Rayan, Maaike en Marwa.
+
+<img src="https://user-images.githubusercontent.com/112861261/223409078-9ba11534-f8e7-45fb-9061-3b2f357460c5.png" width="400">
+<img src="https://user-images.githubusercontent.com/112861261/223409190-13d6922b-1146-4545-ab42-e47e1aff4647.png" width="400">
+<img src="https://user-images.githubusercontent.com/112861261/223409261-7895c17c-ee81-4c72-9ef7-682fe8ee90fd.png" width="400">
+
+<img src="https://user-images.githubusercontent.com/112861261/223409719-5b2accd9-990b-4fcd-af64-82cc5a8a6684.png" width="400">
+
+
 
 ## _Dinsdag 07-03-2023 🗓️_
 
