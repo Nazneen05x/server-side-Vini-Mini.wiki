@@ -1,3 +1,4 @@
+# WEEK 1: SERVER-SIDE-VINI-MINI 🥜
 ## _Maandag 06-03-2023 🗓️_
 
 ## Inventarisatie
