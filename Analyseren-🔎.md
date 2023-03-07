@@ -23,6 +23,15 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 
 ## User Stories
 
+## Github project board
+
+Ik heb een Github project board aangemaakt, om bij te houden wat ik allemaal moet doen voor deze sprint (project) en wat ik allemaal al heb gedaan (afgerond)
+
+> Bekijk hier de project board: https://github.com/users/Nazneen05x/projects/3
+
+<img src="https://user-images.githubusercontent.com/112861261/223468907-f12abde1-c757-49a5-8b60-c084ccd761b3.png" width="500">
+
+
 
 ## Definitions of done ✅
 
