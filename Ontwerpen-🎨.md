@@ -15,4 +15,7 @@
 
 ## Figma 🖼️
 
-<img src="https://user-images.githubusercontent.com/112861261/223778387-395f1aec-a43b-4619-bc47-1b22e01dee58.png" width="700">
+<img src="https://user-images.githubusercontent.com/112861261/223784052-3a43d552-8491-4c77-b0f5-a9f96be06b4f.png" width="700">
+<img src="https://user-images.githubusercontent.com/112861261/223784179-810b842d-e58f-4d5a-b257-890d732a8d15.png" width="700">
+
+
