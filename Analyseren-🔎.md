@@ -44,6 +44,13 @@ Ik heb een Github project board aangemaakt, om bij te houden en af te vinken, wa
 
 <img src="https://user-images.githubusercontent.com/112861261/223468907-f12abde1-c757-49a5-8b60-c084ccd761b3.png" width="700">
 
+## Woensdag 08-03-2023 🗓️
+
+## User stories 👥
+* > #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit 
+* > #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen. 
+* > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
+
 
 ## Definitions of done ✅
 
