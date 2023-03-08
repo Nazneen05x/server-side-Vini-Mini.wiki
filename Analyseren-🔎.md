@@ -45,7 +45,8 @@ Ik heb een Github project board aangemaakt, om bij te houden en af te vinken wat
 <img src="https://user-images.githubusercontent.com/112861261/223468907-f12abde1-c757-49a5-8b60-c084ccd761b3.png" width="700">
 
 ## _Woensdag 08-03-2023 🗓️_
-
+## User stories 👥
+## Vini Mini API 👩🏾‍💻
 ## Definitions of done ✅
 
 * Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
