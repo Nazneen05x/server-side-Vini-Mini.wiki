@@ -11,6 +11,9 @@
 * Wiki en read me schrijven. 
 
 ## Doel opdracht 🎯 - Opdrachtgever 🥜
+Het doel van deze sprint is een server-side website maken met een bestaande Rest api voor een opdrachtgever. Elke opdrachtgever heeft zijn eigen rest api. Ik heb gekozen (besloten) om bij mijn oude opdrachtgevers te blijven.
+
+> Vini Mini is een start up en is opgericht door twee moeders, Vini Mini verkoopt producten om vroegtijdig allergenen te voorkomen.  Vini Mini wil in de toekomst hun assortiment verbreiden met meer allergenen en ze willen doorgroeien in heel Europa.
 
 ## Debriefing 📝
 Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven voor de opdrachtgever. Deze debriefing heb ik samen geschreven met: Rayan, Maaike en Marwa.
