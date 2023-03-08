@@ -38,7 +38,7 @@ Ik heb samen met team Vini Mini, relevante werk van semester 1 en wat sticky not
 
 ## Github project board 🗒️
 
-Ik heb een Github project board aangemaakt, om bij te houden en af te vinken wat ik allemaal heb gedaan (afgerond) en moet doen voor deze sprint (project)
+Ik heb een Github project board aangemaakt, om bij te houden en af te vinken, wat ik allemaal moet doen en wat ik allemaal al heb gedaan (afgerond), voor deze sprint (project). 
 
 > Bekijk hier de project board: https://github.com/users/Nazneen05x/projects/3
 
