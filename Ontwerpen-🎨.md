@@ -1,1 +1,2 @@
+# WEEK 1: SERVER-SIDE-VINI-MINI 🥜
 ## Woensdag 08-03-2023 🗓️ 
