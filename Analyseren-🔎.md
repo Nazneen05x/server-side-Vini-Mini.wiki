@@ -30,6 +30,7 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 ## _Dinsdag 07-03-2023 🗓️_
 
 ##  Sprintplanning Miro Board 🗒️
+Ik heb samen met team Vini Mini, relevante werk van semester 1 en wat sticky notes geïmplementeerd (toegevoegd) aan de sprintplanning. Ik heb complimenten en een tip toegevoegd aan de sticky notes.
 
 > Bekijk hier de miro board: https://miro.com/app/board/uXjVPiPejQ8=/
 
