@@ -16,7 +16,7 @@ Het doel van deze sprint is een server-side website maken met een bestaande Rest
 > Vini Mini is een start up en is opgericht door twee moeders, Vini Mini verkoopt producten om vroegtijdig allergenen te voorkomen.  Vini Mini wil in de toekomst hun assortiment verbreiden met meer allergenen en ze willen doorgroeien in heel Europa.
 
 ## Debriefing 📝
-Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven voor de opdrachtgever. Deze debriefing heb ik samen geschreven met: Rayan, Maaike en Marwa.
+Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven voor de opdrachtgevers. Deze debriefing heb ik samen met, Rayan, Maaike en Marwa geschreven. 
 
 <img src="https://user-images.githubusercontent.com/112861261/223409719-5b2accd9-990b-4fcd-af64-82cc5a8a6684.png" width="400">
 <img src="https://user-images.githubusercontent.com/112861261/223409078-9ba11534-f8e7-45fb-9061-3b2f357460c5.png" width="400">
