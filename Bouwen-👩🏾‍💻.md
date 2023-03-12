@@ -21,9 +21,12 @@ Maaike heeft me geholpen met het oplossen van het error. De error was dat ik in 
 
 <img src="https://user-images.githubusercontent.com/112861261/224568629-a2448858-99b6-4ed7-b23b-9c6a5f604f57.png" width="800">
 
-## Head.ejs
+## Head.ejs 👩🏾‍💻
 
+<img src="https://user-images.githubusercontent.com/112861261/224568824-d2391c45-8705-413c-9b44-7f18bea59667.png" width="800">
 
+## Foot.ejs  👩🏾‍💻
+<img src="https://user-images.githubusercontent.com/112861261/224568937-2420d166-c342-4ca6-a905-3cf5708cc3f4.png" width="800">
 
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
