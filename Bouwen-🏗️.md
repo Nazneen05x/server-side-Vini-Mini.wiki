@@ -2,3 +2,5 @@
 ## Woensdag 08-03-2023 🗓️
 
 ## Donderdag 09-03-2023 🗓️
+
+# WEEK 2: SERVER-SIDE-VINI-MINI 🥜
