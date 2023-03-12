@@ -4,10 +4,26 @@ Ik heb vandaag geprobeerd om mijn ontwikkelomgeving te installeren. Is mij helaa
 ## Error ❌
 <img src="https://user-images.githubusercontent.com/112861261/224567933-44cdb81d-f7f0-4e61-9f95-625a2151ad74.png" width="900">
 
+## Mappen (ontwikkelomgeving)📂
+<img src="https://user-images.githubusercontent.com/112861261/224568739-26b9cb67-b7d1-45c6-9c00-57957d3b3c53.png" width="700">
+
+
 ## Donderdag 09-03-2023 🗓️
 
 Vandaag ben ik verder gegaan met het oplossen van de error en het bouwen van het menu en footer.
 
 Maaike heeft me geholpen met het oplossen van het error. De error was dat ik in de package.json bestand de start moest veranderen. "node app.js" naar node index.js veranderen.
+
+## Oplossing ✅
+<img src="https://user-images.githubusercontent.com/112861261/224568251-856faf1f-6ee5-45ca-a763-89e6d20939c8.png" width="800">
+
+## Menu/footer 👩🏾‍💻
+
+<img src="https://user-images.githubusercontent.com/112861261/224568629-a2448858-99b6-4ed7-b23b-9c6a5f604f57.png" width="800">
+
+## Head.ejs
+
+
+
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
