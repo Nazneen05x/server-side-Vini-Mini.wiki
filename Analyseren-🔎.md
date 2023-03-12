@@ -46,11 +46,21 @@ Ik heb een Github project board aangemaakt, om bij te houden en af te vinken, wa
 
 ## Woensdag 08-03-2023 🗓️
 
+Vandaag heb ik een user story uitgekozen en ben ik begonnen met het ontwerp proces. Ik kon uitkiezen uit een of meerdere User stories, ik heb voorlopig een user story uitgekozen. Ik heb user story nummer 23 gekozen. In semester 1 ben ik begonnen met het maken van een dagboek (afvinklijst en agenda) voor de opdrachtgevers. Deze keer wilde ik even iets anders maken voor de opdrachtgevers. Maaike gaat verder met onze dagboek (afvinklijst en agenda).
+
+Inventarisatie user story 👥
+
+* Een overzichtspagina maken.
+* Inhoud (voedingssupplement producten).
+* Menu.
+* footer.
+
 ## User stories 👥
 * > #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit 
 * > #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen. 
 * > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
 
+WEEK 2: SERVER-SIDE-VINI-MINI 🥜
 
 ## Definitions of done ✅
 
