@@ -1,6 +1,8 @@
 # WEEK 1: SERVER-SIDE-VINI-MINI 🥜
 ## Woensdag 08-03-2023 🗓️ 
 
+Ik ben vandaag begonnen met het ontwerp proces. Ik heb besloten om eerst het menu en footer te bouwen (ontwerpen). Ik heb het menu en footer gebruikt van Vini Mini als inspiratie. Ik heb eerst een snelle schets gemaakt en daarna de schets in Figma gemaakt (visueel uitgewerkt). Het ontwerp bestaat uit het menu en footer van Vini Mini, ik heb de vormen van Vini Mini geimplementeerd om het nog wat meer te opvrolijken.
+
 ## Inspiratie Vini Mini 🥜
 
 <img src="https://user-images.githubusercontent.com/112861261/223780337-d78c5039-3f47-4e8c-bfca-e3b7ede75110.png" width="700">
