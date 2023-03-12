@@ -20,6 +20,6 @@ Ik ben vandaag begonnen met het ontwerp proces. Ik heb besloten om eerst het men
 <img src="https://user-images.githubusercontent.com/112861261/223784052-3a43d552-8491-4c77-b0f5-a9f96be06b4f.png" width="700">
 <img src="https://user-images.githubusercontent.com/112861261/223784179-810b842d-e58f-4d5a-b257-890d732a8d15.png" width="700">
 
-WEEK 2: SERVER-SIDE-VINI-MINI 🥜
+# WEEK 2: SERVER-SIDE-VINI-MINI 🥜
 
 
