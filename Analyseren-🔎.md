@@ -60,7 +60,7 @@ Inventarisatie user story 👥
 * > #20 Als ouder wil ik van een product informatie en het stappenplan kunnen bekijken, zodat ik kan beslissen of ik een product wil kopen. 
 * > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
 
-WEEK 2: SERVER-SIDE-VINI-MINI 🥜
+# WEEK 2: SERVER-SIDE-VINI-MINI 🥜
 
 ## Definitions of done ✅
 
