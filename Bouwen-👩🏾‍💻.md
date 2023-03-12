@@ -28,5 +28,11 @@ Maaike heeft me geholpen met het oplossen van het error. De error was dat ik in 
 ## Foot.ejs  👩🏾‍💻
 <img src="https://user-images.githubusercontent.com/112861261/224568937-2420d166-c342-4ca6-a905-3cf5708cc3f4.png" width="800">
 
+## CSS 🎨
+<img src="https://user-images.githubusercontent.com/112861261/224569115-1e367dac-87db-4322-98db-9a333cf2846b.png" width="800">
+<img src="https://user-images.githubusercontent.com/112861261/224569155-dfe8a418-ada8-4a63-a4d1-33d4ce6baafd.png" width="800">
+
+
+
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
