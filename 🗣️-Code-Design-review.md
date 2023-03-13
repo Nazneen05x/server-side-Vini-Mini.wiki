@@ -30,3 +30,15 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Dialog
 * Classes combineren
 * Rem, em
+
+* **Integreren:**
+
+* Link aanmaken in Github Pages
+* Html bestanden combineren met elkaar (medestudenten Vini Mini)
+
+* **Testen:**
+
+* User test - scenario's schrijven
+* Lightroom test
+* WCAG test
+* Handmatige test
