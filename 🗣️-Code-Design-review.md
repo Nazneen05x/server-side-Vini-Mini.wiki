@@ -47,3 +47,5 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 ### Gekregen issues:
 > Bekijk hier de issues:
 ### Gegeven issues:
+
+## Drie dingen die ik geleerd heb ✏️ 
