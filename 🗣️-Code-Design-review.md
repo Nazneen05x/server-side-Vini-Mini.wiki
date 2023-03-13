@@ -4,6 +4,7 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 
 
 ## Microsoft teams 👥
+<img src="https://user-images.githubusercontent.com/112861261/224761599-2a7313d5-d36a-478f-b66e-88da25ff14fa.png" width="700">
 
 ## Best practices ✨ 
 * **Analyseren:**
