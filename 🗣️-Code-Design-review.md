@@ -16,3 +16,17 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Wireflows
 * Visuele hiërarchie (typografie)
 * Visual thinking (schetsen met charley)
+
+* **Bouwen:**
+
+* DRY
+* Custom properties (root, var)
+* Comments
+* Formatting (prettier)
+* After-elementen: nth-child, hover, backdrop
+* Mediaqueries
+* Keyframes
+* ">" tussen de elementen om te verwijzen naar bepaald item
+* Dialog
+* Classes combineren
+* Rem, em
