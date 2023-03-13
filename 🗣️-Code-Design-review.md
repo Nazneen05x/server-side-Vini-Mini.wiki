@@ -5,7 +5,7 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 
 ## Microsoft teams 👥
 
-## Best practices
+## Best practices ✨ 
 * **Analyseren:**
 * Briefing
 * Debriefing schrijven
@@ -42,3 +42,5 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Lightroom test
 * WCAG test
 * Handmatige test
+
+## Issues 🗣️
