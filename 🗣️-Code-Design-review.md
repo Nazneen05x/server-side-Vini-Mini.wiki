@@ -44,3 +44,6 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Handmatige test
 
 ## Issues 🗣️
+### Gekregen issues:
+> Bekijk hier de issues:
+### Gegeven issues:
