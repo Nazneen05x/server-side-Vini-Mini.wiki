@@ -64,7 +64,7 @@ Inventarisatie user story 👥
 ## Maandag 13-03-2023 🗓️
 Mijn planning voor deze week. 
 ## Github project board 🗒️
-> Bekijk de planning hier:https://github.com/users/Nazneen05x/projects/3
+> Bekijk hier de planning:https://github.com/users/Nazneen05x/projects/3
 
 ## Definitions of done ✅
 
