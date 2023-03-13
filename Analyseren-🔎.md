@@ -62,7 +62,7 @@ Inventarisatie user story 👥
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
 ## Maandag 13-03-2023 🗓️
-Mijn planning van deze week. 
+Mijn planning voor deze week. 
 ## Github project board 🗒️
 > Bekijk de planning hier:
 ## Definitions of done ✅
