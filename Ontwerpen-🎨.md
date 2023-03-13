@@ -25,4 +25,4 @@ Ik ben vandaag begonnen met het ontwerp proces. Ik heb besloten om eerst het men
 ## Maandag 13-03-2023 🗓️
 Woensdag was ik al begonnen met het ontwerpen van het menu en footer. Vandaag ben ik verder gegaan met het ontwerpen in Figma. Ik heb nu de inhoud ontworpen. Het is nog niet helemaal af, maar ik weet nu hoe ik de website wil hebben voor de opdrachtgever!
 
-Figma 🖼️
+## Figma 🖼️
