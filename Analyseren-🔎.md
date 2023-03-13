@@ -1,5 +1,5 @@
 # WEEK 1: SERVER-SIDE-VINI-MINI 🥜
-## _Maandag 06-03-2023 🗓️_
+## Maandag 06-03-2023 🗓️
 
 ## Inventarisatie 📋
 * Server-side website maken voor de opdrachtgever met een REST API. 
@@ -27,7 +27,7 @@ Ik heb al in semester 1 (sprint 2: the client case) een debriefing geschreven vo
 
 
 
-## _Dinsdag 07-03-2023 🗓️_
+## Dinsdag 07-03-2023 🗓️
 
 ##  Sprintplanning Miro Board 🗒️
 Ik heb samen met team Vini Mini, relevante werk van semester 1 en wat sticky notes geïmplementeerd (toegevoegd) aan de sprintplanning. Ik heb complimenten en een tip toegevoegd aan de sticky notes.
@@ -61,7 +61,7 @@ Inventarisatie user story 👥
 * > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
-## _Maandag 13-03-2023 🗓️_
+## Maandag 13-03-2023 🗓️
 
 ## Definitions of done ✅
 
