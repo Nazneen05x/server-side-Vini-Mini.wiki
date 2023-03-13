@@ -64,7 +64,8 @@ Inventarisatie user story 👥
 ## Maandag 13-03-2023 🗓️
 Mijn planning voor deze week. 
 ## Github project board 🗒️
-> Bekijk de planning hier:
+> Bekijk de planning hier: https://github.com/users/Nazneen05x/projects/3
+
 ## Definitions of done ✅
 
 * Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
