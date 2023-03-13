@@ -61,6 +61,7 @@ Inventarisatie user story 👥
 * > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
+## _Maandag 13-03-2023 🗓️_
 
 ## Definitions of done ✅
 
