@@ -62,7 +62,9 @@ Inventarisatie user story 👥
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
 ## Maandag 13-03-2023 🗓️
-
+Mijn planning van deze week. 
+## Github project board 🗒️
+> Bekijk de planning hier:
 ## Definitions of done ✅
 
 * Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
