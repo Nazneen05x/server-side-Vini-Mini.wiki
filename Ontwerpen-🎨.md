@@ -29,6 +29,9 @@ Woensdag was ik al begonnen met het ontwerpen van het menu en footer. Vandaag be
 <img src="https://user-images.githubusercontent.com/112861261/225431676-13ac9722-0332-47bf-822e-425a75e76575.png" width="600">
 
 ## Dinsdag 14-03-2023 🗓️
+Ik ben vandaag verder gegaan met het afmaken van het ontwerp in figma. En ik heb een snelle breakdown-schets gemaakt.
+
+Mijn ontwerp bevat een menu en een footer. In het midden de inhoud (overzicht producten). Het doel is om een overzicht pagina te maken van de producten van Vini Mini. Ik heb de huisstijl (kleuren, beeld enz) van Vini Mini geïmplementeerd in het ontwerp.
 
 ## Figma eindresultaat  🖼️
 <img src="https://user-images.githubusercontent.com/112861261/225432181-c82e7802-3e18-46dc-b07f-85813ee0fe04.png" width="600">
