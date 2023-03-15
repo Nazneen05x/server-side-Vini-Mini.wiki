@@ -34,3 +34,6 @@ Woensdag was ik al begonnen met het ontwerpen van het menu en footer. Vandaag be
 <img src="https://user-images.githubusercontent.com/112861261/225432181-c82e7802-3e18-46dc-b07f-85813ee0fe04.png" width="600">
 
 ## Breakdown-schets✏️
+
+<img src="https://user-images.githubusercontent.com/112861261/225439906-345f7c75-c19b-446c-835c-f42db215bb55.png" width="600">
+
