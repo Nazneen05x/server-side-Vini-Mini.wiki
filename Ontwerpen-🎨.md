@@ -25,9 +25,12 @@ Ik ben vandaag begonnen met het ontwerp proces. Ik heb besloten om eerst het men
 ## Maandag 13-03-2023 🗓️
 Woensdag was ik al begonnen met het ontwerpen van het menu en footer. Vandaag ben ik verder gegaan met het ontwerpen in Figma. Ik heb nu de inhoud ontworpen. Het is nog niet helemaal af, maar ik weet nu hoe ik de website wil hebben voor de opdrachtgever!
 
-## Figma 🖼️
+## Figma  🖼️
 <img src="https://user-images.githubusercontent.com/112861261/225431676-13ac9722-0332-47bf-822e-425a75e76575.png" width="600">
 
-## Figma eindresultaat 🖼️
+## Dinsdag 14-03-2023 🗓️
+
+## Figma eindresultaat  🖼️
 <img src="https://user-images.githubusercontent.com/112861261/225432181-c82e7802-3e18-46dc-b07f-85813ee0fe04.png" width="600">
 
+## Breakdown-schets✏️
