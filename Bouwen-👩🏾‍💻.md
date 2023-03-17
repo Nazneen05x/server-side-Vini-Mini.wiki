@@ -40,3 +40,13 @@ Maaike heeft me geholpen met het oplossen van het error. De error was dat ik in 
 ## index.ejs
 <img src="https://user-images.githubusercontent.com/112861261/225883418-2aead274-5637-4b4f-bf22-c9a205d10762.png" width="800">
 
+## Ei.ejs
+
+<img src="https://user-images.githubusercontent.com/112861261/225884459-19c9e564-43e5-4151-9d9f-660c955c3c19.png" width="800">
+
+## index.js
+
+<img src="https://user-images.githubusercontent.com/112861261/225884660-04e7b90e-4c0b-47d7-bad9-7a20be6d1309.png" width="800">
+
+
+
