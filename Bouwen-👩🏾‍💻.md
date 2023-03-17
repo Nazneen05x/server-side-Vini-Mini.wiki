@@ -36,3 +36,7 @@ Maaike heeft me geholpen met het oplossen van het error. De error was dat ik in 
 
 
 # WEEK 2: SERVER-SIDE-VINI-MINI 🥜
+
+## index.ejs
+<img src="https://user-images.githubusercontent.com/112861261/225883418-2aead274-5637-4b4f-bf22-c9a205d10762.png" width="800">
+
