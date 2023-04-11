@@ -51,9 +51,9 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 
 ## Roelie:
 
-<img width="800" alt="Scherm­afbeelding 2023-04-12 om 01 27 55" src="https://user-images.githubusercontent.com/112861261/231310603-cc1b7699-6510-41ac-ac24-2b9d656a5be7.png">
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 27 55" src="https://user-images.githubusercontent.com/112861261/231310603-cc1b7699-6510-41ac-ac24-2b9d656a5be7.png">
 
-<img width="800" alt="Scherm­afbeelding 2023-04-12 om 01 28 11" src="https://user-images.githubusercontent.com/112861261/231310637-37121621-95fa-4be7-905e-10c5afd078e8.png">
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 28 11" src="https://user-images.githubusercontent.com/112861261/231310637-37121621-95fa-4be7-905e-10c5afd078e8.png">
 
 
 ## Gekregen issues:
