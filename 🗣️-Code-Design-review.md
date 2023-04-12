@@ -47,19 +47,34 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 ## Issues 🗣️
 ## Issues verwerkt:
 
+> Bekijk hier: https://github.com/Nazneen05x/server-side-Vini-Mini/issues?q=is%3Aissue+is%3Aclosed
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 14 22 16" src="https://user-images.githubusercontent.com/112861261/231455676-672dc0e1-8890-4625-926d-5e93bc405043.png">
+
+<img width="700" alt="Scherm­afbeelding 2023-04-12 om 14 22 01" src="https://user-images.githubusercontent.com/112861261/231455711-567db11c-b77e-47eb-974b-f48c33445976.png">
+
+
+
 ## Gegeven issues:
 
+
 ## Maaike:
+> Bekijk hier: https://github.com/Maaike0904/server-side-rendering-vini-mini/issues/8
+
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 27 09" src="https://user-images.githubusercontent.com/112861261/231453401-fb079ae4-26c9-4c83-9567-1ee474a41f5b.png">
 
 
 ## Roelie:
+
+> Bekijk hier: https://github.com/r20222/server-side-rendering/issues/12
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 27 55" src="https://user-images.githubusercontent.com/112861261/231310603-cc1b7699-6510-41ac-ac24-2b9d656a5be7.png">
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 28 11" src="https://user-images.githubusercontent.com/112861261/231310637-37121621-95fa-4be7-905e-10c5afd078e8.png">
 
 ## Zenit:
+
+> Bekijk hier: https://github.com/zenitba/server-side-rendering/issues/11
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 01 31 41" src="https://user-images.githubusercontent.com/112861261/231453527-88ac569b-396d-4bb8-b7b7-2429d1b23c09.png">
 
