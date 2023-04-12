@@ -45,11 +45,15 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Handmatige test
 
 ## Issues 🗣️
-## Verwerkte issues::
+## Verwerkte issues:
 
-> Bekijk hier: https://github.com/Nazneen05x/server-side-Vini-Mini/issues?q=is%3Aissue+is%3Aclosed
+## Maaike:
+> Bekijk hier: https://github.com/Nazneen05x/server-side-Vini-Mini/issues/2
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 14 22 16" src="https://user-images.githubusercontent.com/112861261/231455676-672dc0e1-8890-4625-926d-5e93bc405043.png">
+
+## Roelie:
+> Bekijk hier: https://github.com/Nazneen05x/server-side-Vini-Mini/issues/3
 
 <img width="700" alt="Scherm­afbeelding 2023-04-12 om 14 22 01" src="https://user-images.githubusercontent.com/112861261/231455711-567db11c-b77e-47eb-974b-f48c33445976.png">
 
