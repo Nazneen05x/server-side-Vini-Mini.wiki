@@ -92,3 +92,4 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 * Met de Foreach functie (element) ga je langs elk onderdeel (categorie) van de api. Dus elk data (member of product) Krijgt data.
 
 * For Loop:
+* Met een for loop kan je code herhalen zodat er een resultaat uit komt. Dus bijvoorbeeld cijfers optellen en komt een resultaat uit. 
