@@ -86,4 +86,9 @@ Vandaag heb ik samen met Maaike, Roelie en Zenit een online Code Design review g
 
 
 
-## Drie dingen die ik geleerd heb ✏️ 
+## Twee dingen die ik geleerd heb ✏️ 
+
+* Foreach: 
+* Met de Foreach functie (element) ga je langs elk onderdeel (categorie) van de api. Dus elk data (member of product) Krijgt data.
+
+* For Loop:
