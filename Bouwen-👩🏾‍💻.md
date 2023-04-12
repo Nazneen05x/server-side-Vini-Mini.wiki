@@ -50,5 +50,7 @@ Hieronder zie je mij code, wat ik heb geimplementeerd betreft data, voor mijn pr
 
 <img src="https://user-images.githubusercontent.com/112861261/225884660-04e7b90e-4c0b-47d7-bad9-7a20be6d1309.png" width="800">
 
+## Whois API:
 
+<img width="800" alt="Scherm­afbeelding 2023-04-13 om 00 31 59" src="https://user-images.githubusercontent.com/112861261/231600522-55882a4e-1ce6-49f6-9948-dc8a6c49eedf.png">
 
